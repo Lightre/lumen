@@ -14,7 +14,7 @@ perf = []
 eframe = { version = "0.37", default-features = false, features = ["default_fonts", "glow", "accesskit"] }
 image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp", "gif", "bmp", "tiff"] }
 gif = { version = "0.14", default-features = false, features = ["std"] }
-rfd = { version = "0.17.2", default-features = false }
+rfd = { version = "0.18.0", default-features = false }
 natord = "1.0.9"
 
 [dev-dependencies]
